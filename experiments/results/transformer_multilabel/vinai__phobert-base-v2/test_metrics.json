@@ -1,0 +1,111 @@
+{
+  "pair_micro_precision": 0.7634635691657867,
+  "pair_micro_recall": 0.8648325358851675,
+  "pair_micro_f1": 0.8109927089175547,
+  "pair_macro_f1": 0.5047844913158533,
+  "pair_weighted_f1": 0.8317379715186858,
+  "pair_subset_accuracy": 0.5396039603960396,
+  "pair_hamming_loss": 0.06951320132013201,
+  "aspect_micro_f1": 0.8988910632746249,
+  "aspect_macro_f1": 0.8101790495148731,
+  "sentiment_micro_f1": 0.9070422535211268,
+  "sentiment_macro_f1": 0.7887225274921198,
+  "pair_classification_report": {
+    "Dịch vụ#Tích cực": {
+      "precision": 0.8960396039603961,
+      "recall": 0.9783783783783784,
+      "f1-score": 0.9354005167958657,
+      "support": 185.0
+    },
+    "Dịch vụ#Tiêu cực": {
+      "precision": 0.88,
+      "recall": 0.7586206896551724,
+      "f1-score": 0.8148148148148148,
+      "support": 29.0
+    },
+    "Dịch vụ#Bình thường": {
+      "precision": 0.14285714285714285,
+      "recall": 0.18181818181818182,
+      "f1-score": 0.16,
+      "support": 11.0
+    },
+    "Chất lượng sản phẩm#Tích cực": {
+      "precision": 0.9331395348837209,
+      "recall": 0.9610778443113772,
+      "f1-score": 0.9469026548672567,
+      "support": 334.0
+    },
+    "Chất lượng sản phẩm#Tiêu cực": {
+      "precision": 0.72,
+      "recall": 0.8674698795180723,
+      "f1-score": 0.7868852459016393,
+      "support": 83.0
+    },
+    "Chất lượng sản phẩm#Bình thường": {
+      "precision": 0.4186046511627907,
+      "recall": 0.47368421052631576,
+      "f1-score": 0.4444444444444444,
+      "support": 38.0
+    },
+    "Giá cả#Tích cực": {
+      "precision": 0.9036144578313253,
+      "recall": 0.9493670886075949,
+      "f1-score": 0.9259259259259259,
+      "support": 79.0
+    },
+    "Giá cả#Tiêu cực": {
+      "precision": 0.4166666666666667,
+      "recall": 0.4166666666666667,
+      "f1-score": 0.4166666666666667,
+      "support": 12.0
+    },
+    "Giá cả#Bình thường": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 1.0
+    },
+    "Khác#Tích cực": {
+      "precision": 0.3225806451612903,
+      "recall": 0.4,
+      "f1-score": 0.35714285714285715,
+      "support": 50.0
+    },
+    "Khác#Tiêu cực": {
+      "precision": 0.16279069767441862,
+      "recall": 0.7777777777777778,
+      "f1-score": 0.2692307692307692,
+      "support": 9.0
+    },
+    "Khác#Bình thường": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 5.0
+    },
+    "micro avg": {
+      "precision": 0.7634635691657867,
+      "recall": 0.8648325358851675,
+      "f1-score": 0.8109927089175547,
+      "support": 836.0
+    },
+    "macro avg": {
+      "precision": 0.48302445001647926,
+      "recall": 0.5637383931049614,
+      "f1-score": 0.5047844913158533,
+      "support": 836.0
+    },
+    "weighted avg": {
+      "precision": 0.8064282624464829,
+      "recall": 0.8648325358851675,
+      "f1-score": 0.8317379715186858,
+      "support": 836.0
+    },
+    "samples avg": {
+      "precision": 0.8335661244695899,
+      "recall": 0.8874941065535125,
+      "f1-score": 0.8385410244321136,
+      "support": 836.0
+    }
+  }
+}

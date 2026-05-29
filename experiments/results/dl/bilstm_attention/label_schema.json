@@ -1,0 +1,33 @@
+{
+  "pair_labels": [
+    "Dịch vụ#Tích cực",
+    "Dịch vụ#Tiêu cực",
+    "Dịch vụ#Bình thường",
+    "Chất lượng sản phẩm#Tích cực",
+    "Chất lượng sản phẩm#Tiêu cực",
+    "Chất lượng sản phẩm#Bình thường",
+    "Giá cả#Tích cực",
+    "Giá cả#Tiêu cực",
+    "Giá cả#Bình thường",
+    "Khác#Tích cực",
+    "Khác#Tiêu cực",
+    "Khác#Bình thường"
+  ],
+  "aspects": [
+    "Dịch vụ",
+    "Chất lượng sản phẩm",
+    "Giá cả",
+    "Khác"
+  ],
+  "sentiments": [
+    "Tích cực",
+    "Tiêu cực",
+    "Bình thường"
+  ],
+  "aspect_conditioned_labels": [
+    "Không đề cập",
+    "Tích cực",
+    "Tiêu cực",
+    "Bình thường"
+  ]
+}

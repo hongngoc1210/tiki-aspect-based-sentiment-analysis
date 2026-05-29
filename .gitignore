@@ -1,0 +1,8 @@
+src/models/**/checkpoints/
+**/checkpoints/
+__pycache__
+*.pyc
+*.pth
+*.bin
+*.csv
+*.examine

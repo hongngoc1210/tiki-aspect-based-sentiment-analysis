@@ -1,0 +1,58 @@
+{
+  "splits": {
+    "train": {
+      "reviews": 3231,
+      "label_instances": 6682,
+      "avg_labels_per_review": 2.0681
+    },
+    "dev": {
+      "reviews": 403,
+      "label_instances": 825,
+      "avg_labels_per_review": 2.0471
+    },
+    "test": {
+      "reviews": 404,
+      "label_instances": 836,
+      "avg_labels_per_review": 2.0693
+    }
+  },
+  "pair_distribution": {
+    "Chất lượng sản phẩm#Tích cực": 3303,
+    "Dịch vụ#Tích cực": 1939,
+    "Chất lượng sản phẩm#Tiêu cực": 812,
+    "Giá cả#Tích cực": 716,
+    "Khác#Tích cực": 504,
+    "Chất lượng sản phẩm#Bình thường": 396,
+    "Dịch vụ#Tiêu cực": 334,
+    "Khác#Tiêu cực": 82,
+    "Giá cả#Tiêu cực": 74,
+    "Dịch vụ#Bình thường": 70,
+    "Khác#Bình thường": 59,
+    "Giá cả#Bình thường": 54
+  },
+  "aspect_distribution": {
+    "Chất lượng sản phẩm": 4511,
+    "Dịch vụ": 2343,
+    "Giá cả": 844,
+    "Khác": 645
+  },
+  "sentiment_distribution": {
+    "Tích cực": 6462,
+    "Tiêu cực": 1302,
+    "Bình thường": 579
+  },
+  "pair_labels": [
+    "Dịch vụ#Tích cực",
+    "Dịch vụ#Tiêu cực",
+    "Dịch vụ#Bình thường",
+    "Chất lượng sản phẩm#Tích cực",
+    "Chất lượng sản phẩm#Tiêu cực",
+    "Chất lượng sản phẩm#Bình thường",
+    "Giá cả#Tích cực",
+    "Giá cả#Tiêu cực",
+    "Giá cả#Bình thường",
+    "Khác#Tích cực",
+    "Khác#Tiêu cực",
+    "Khác#Bình thường"
+  ]
+}
